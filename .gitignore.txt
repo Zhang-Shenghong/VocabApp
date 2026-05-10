@@ -1,0 +1,24 @@
+# 忽略构建文件夹
+build-*/
+release/
+debug/
+
+# 忽略由UI文件自动生成的代码
+ui_*.h
+
+# 忽略Qt Creator的用户配置文件
+*.pro.user
+*.pro.user.*
+
+# 忽略编译产物
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+moc_*.cpp
+qrc_*.cpp
+
+# 忽略发布打包文件夹（强烈建议！）
+VocabApp发布版/

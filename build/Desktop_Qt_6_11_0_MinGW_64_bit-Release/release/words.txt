@@ -1,0 +1,9 @@
+apple,苹果
+book,书
+cat,猫
+dog,狗
+hello,你好
+world,世界
+computer,计算机
+language,语言
+cat,猫
